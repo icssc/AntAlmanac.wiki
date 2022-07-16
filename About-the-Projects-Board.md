@@ -1,4 +1,8 @@
 We use a GitHub project to organize our issues: https://github.com/orgs/icssc/projects/8/views/1  
+
+The purpose of using the board is to clearly identify which issues the AntAlmanac team in ICSSC projects committee is going to work on and which we're leaving for open-source contributors and to track our progress during sprints.
+
+
 Here is an explanation for each of the columns:
 
 |Column|Description|
@@ -11,6 +15,5 @@ Here is an explanation for each of the columns:
 | Under Review 🛠 | Any issue that has an associated pull request in review|
 | Done 💪 | Closed issues that were recently on the board. This will get cleared after every sprint. |
 
-The purpose of using the board is to clearly identify which issues the AntAlmanac team in ICSSC projects committee is going to work on and which we're leaving for open-source contributors and to track our progress during sprints.
 
 ![screenshot](https://user-images.githubusercontent.com/48658337/179345900-c9afa058-0b9b-4b95-82f6-13356df48214.png)
