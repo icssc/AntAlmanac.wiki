@@ -10,3 +10,5 @@ Here is an explanation for each of the columns:
 | Todo 👀 | Issues the team has picked up for the current sprint|
 | In Review 🛠 | Any issue that has an associated pull request in review|
 | Done 💪 | Closed issues that were recently on the board. This will get cleared after every sprint. |
+
+![screenshot](https://user-images.githubusercontent.com/48658337/179345900-c9afa058-0b9b-4b95-82f6-13356df48214.png)
