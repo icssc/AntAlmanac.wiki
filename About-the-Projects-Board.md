@@ -12,7 +12,7 @@ Here is an explanation for each of the columns:
 | Tech Debt 💵 | Issues that will improve the developer experience by fixing warnings or cleaning up the code to make it easier to read or less bug-prone.|
 | Backlog 😬 | User-facing problems or enhancements that we're planning on working on sometime this school year.|
 | In Progress 🤠| Issues the team has picked up for the current sprint|
-| Under Review 🛠 | Any issue that has an associated pull request in review|
+| Under Review 🧐 | Any issue that has an associated pull request in review|
 | Done 💪 | Closed issues that were recently on the board. This will get cleared after every sprint. |
 
 
