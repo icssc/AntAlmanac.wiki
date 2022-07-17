@@ -20,4 +20,4 @@ One of the problems with our current architecture is the levels of obfuscation y
 8. Switch files again and look at that function. It's one line, `return this.eventtsInCalendar;`, and you notice there was a typo, `eventts` instead of `events`, which wasn't caught because JS objects just let you get any property you want even if it doesn't exist.
 9. Collapse from exhaustion
 
-It's pretty clear we need to make some changes to simplify our architecture. If you have any ideas, post them  under [#334](https://github.com/icssc/AntAlmanac/issues/334)
+It's pretty clear we need to make some changes to simplify our architecture. I'm working on this under [PR #410](https://github.com/icssc/AntAlmanac/pull/410). If you have any other ideas, post them there or under [issue #334](https://github.com/icssc/AntAlmanac/issues/334)
