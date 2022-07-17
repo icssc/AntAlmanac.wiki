@@ -17,7 +17,7 @@ One of the problems with our current architecture is the levels of obfuscation y
 5. See the `this.emit('addedCourseChange')` and ctrl-f it targeting all the source files, because there's literally no other way of figuring out where this routes to.
 6. Find `AppStore.on('addedCoursesChange', this.updateEventsInCalendar);` in `ScheduleCalendar`
 7. Look at `updateEventsInCalendar`. It makes a call to `AppStore.getEventsInCalendar()`
-8. In that function, which is one line, `return this.eventtsInCalendar;`, you notice there was a typo, `eventts` instead of `events`, which wasn't caught because JS objects just let you get any property you want even if it doesn't exist.
+8. Switch files again and look at that function. It's one line, `return this.eventtsInCalendar;`, and you notice there was a typo, `eventts` instead of `events`, which wasn't caught because JS objects just let you get any property you want even if it doesn't exist.
 9. Collapse from exhaustion
 
 It's pretty clear we need to make some changes to simplify our architecture. If you have any ideas, post them  under [#334](https://github.com/icssc/AntAlmanac/issues/334)
