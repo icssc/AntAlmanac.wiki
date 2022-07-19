@@ -1,5 +1,5 @@
 Welcome to the AntAlmanac wiki!
 
-This is basically a blog about AntAlmanac development. So far all the pages are written by the current Tech Lead, @EricPedley.
+This is turning into a blog about AntAlmanac development.
 
 Check out the sidebar on the right for a list of posts.
