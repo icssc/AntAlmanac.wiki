@@ -13,3 +13,22 @@ https://github.com/icssc/AntAlmanac/pull/411
 > the difference between the `.ts` and `.tsx` files is the presence of the embedded HTML-in-JS snippets like <AppBar> and such, which are called Components in React.
 
 - Realized the huge scope of this task and split it up into 4 smaller tasks to complete, each for rewriting a different section of the codebase. This will still end up fine because we can merge them into the parent PR and then squash&merge that one, making the whole rewrite only 1 commit that we can ignore on git blame.
+
+- Just had a tough time rewriting the ConditionalWrapper component in TS, hoping to use this example to illustrate how to read TS error messages. Read it and then read on.
+![image](https://user-images.githubusercontent.com/48658337/179870749-8887f0d8-3f00-4841-90b2-7eb714845491.png)
+The error message looks intimidating but when you break it down is actually makes a lot of sense when we break it down.
+> The | (pipe) character between types, like `Element | ReactElement` is a type union, meaning that either Element or ReactElement are valid. In a parameter type annotation, it means you can pass either as args and it will work. In a return type annotation, it means that you can safely assume the function will return one or the other of those types.
+- First line: The part I underlined in red is just the type structure of the arrow function we're passing as an argument to forwardRef. The part underlined in green is the type that forwardRef expects as its parameter.
+![image](https://user-images.githubusercontent.com/48658337/179871151-c77ee9dc-1c98-4bda-9e91-a24e671eb0a5.png)
+
+- Second line: This is explaining _why_ the red and green types are incompatible. Their return types are different. The blue box and underline are the return type of the function we passed, and the yellow underline is the expected return type of the function we pass to forwardRef.
+![image](https://user-images.githubusercontent.com/48658337/179871384-8e8b04e6-b665-489c-a24c-0642849b5c42.png)
+
+- Third line: This explains why the function return types differ. The blue one has `Element` in the union, while the second one doesn't. This means that our function might return an Element, which is somehow incompatible with ReactElement. If we hover over `wrapper(children)`, it tells us exactly why they're incompatible (underlined in pink):
+![image](https://user-images.githubusercontent.com/48658337/179871823-000a3463-5674-4c02-a015-779e545fe041.png)
+  ReactElement has some properties Element doesn't such as `props`. So, if forwardRef's code calls our function and tries to access the `props` value of the returned object, it might be undefined, so it doesn't let us possible pass a value like that.
+So, the fix? Change the type of children to ReactElement to guarantee it has all the right properties.
+
+![image](https://user-images.githubusercontent.com/48658337/179871994-73d01bbb-902c-4706-baa3-b70545ddd4b1.png)
+
+
