@@ -11,3 +11,5 @@ https://github.com/icssc/AntAlmanac/pull/411
 - Renamed a single file to `.tsx` and fixed the resulting compile errors. Making changes one at a time like this will temporarily mess up the git history, but once we squash and merge it will be reduced to one commit. We can add that commit to our `.git-blame-ignore-revs`, which tells `git blame` what commits to ignore, so we can ignore that one commit.
 
 > the difference between the `.ts` and `.tsx` files is the presence of the embedded HTML-in-JS snippets like <AppBar> and such, which are called Components in React.
+
+- Realized the huge scope of this task and split it up into 4 smaller tasks to complete, each for rewriting a different section of the codebase. This will still end up fine because we can merge them into the parent PR and then squash&merge that one, making the whole rewrite only 1 commit that we can ignore on git blame.
