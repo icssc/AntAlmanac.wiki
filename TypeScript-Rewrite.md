@@ -31,4 +31,5 @@ So, the fix? Change the type of children to ReactElement to guarantee it has all
 
   ![image](https://user-images.githubusercontent.com/48658337/179871994-73d01bbb-902c-4706-baa3-b70545ddd4b1.png)
 
+- This is harder than I thought it would be. I'm having trouble rewriting the News component because its state has two properties that are initialized to null, and later in functions it has checks for if those properties are non-falsy and their length is not zero, but the problem is that since they're intiialized to undefined, the compiler thinks that the second part that checks the length is unreachable, so it assigns the length property the 'never' type since it thinks that it won't be able to get it because that state value is undefined, even though it is updated in another function to be not undefined. Using null gives the same problem. Might have to resort to posting on StackOverflow for this one because I'm not finding existing answers, or rewrite the component as a functional component instead of a class component.
 
