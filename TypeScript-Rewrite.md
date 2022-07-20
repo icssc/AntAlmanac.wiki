@@ -29,6 +29,6 @@ The error message looks intimidating but when you break it down is actually make
   ReactElement has some properties Element doesn't such as `props`. So, if forwardRef's code calls our function and tries to access the `props` value of the returned object, it might be undefined, so it doesn't let us possible pass a value like that.
 So, the fix? Change the type of children to ReactElement to guarantee it has all the right properties.
 
-![image](https://user-images.githubusercontent.com/48658337/179871994-73d01bbb-902c-4706-baa3-b70545ddd4b1.png)
+  ![image](https://user-images.githubusercontent.com/48658337/179871994-73d01bbb-902c-4706-baa3-b70545ddd4b1.png)
 
 
