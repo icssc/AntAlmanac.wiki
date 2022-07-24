@@ -44,3 +44,10 @@ So, the fix? Change the type of children to ReactElement to guarantee it has all
 
 - I just type-annotated state directly on the line it was initialized and it fixed the problem. I was already passing in an interface for state as a parameter to PureComponent but I guess the type system didn't infer that `state` was of that type, so I just needed to explicitly say it. Another problem I spent a lot of time on was where ConditionalWrapper wasn't letting me pass an array of elements into it as a child, and I was confused because the specific array I was passing also contained ConditionalWrappers so I didn't see that the error was coming from the parent conditional wrapper. Once I read that, the error made sense that I was passing an array of elements, not a single one, so it couldn't cast right. I fixed it by just wrapping the list in a fragment.
 
+### Extremely slick object unpacking 😎
+Before:
+![image](https://user-images.githubusercontent.com/48658337/180634187-843c5efc-3a7e-459f-a97f-4002be32c208.png)
+After:
+![image](https://user-images.githubusercontent.com/48658337/180634200-0d8fe534-3771-464f-b9c0-a7d78eb445d4.png)
+
+
