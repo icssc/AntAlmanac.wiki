@@ -49,5 +49,5 @@ Before:
 ![image](https://user-images.githubusercontent.com/48658337/180634187-843c5efc-3a7e-459f-a97f-4002be32c208.png)
 After:
 ![image](https://user-images.githubusercontent.com/48658337/180634200-0d8fe534-3771-464f-b9c0-a7d78eb445d4.png)
-And all the references to state worked without any further code changes 😎
+And all the references to state worked without any further code changes (except renaming `eventName` to `title` for consistency) 😎
 
