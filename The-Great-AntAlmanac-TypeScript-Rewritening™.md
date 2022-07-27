@@ -84,6 +84,23 @@ handleClick is a function defined in ScreenshotButton that actually creates the 
 And onTakeScreenshot is both the name of ScreenshotButton's parameter we're passing this arrow function to, as well as the name of a prop being passed to CalendarPaneToolbar. Basically, all this arrow function does is call logAnalytics and then pass handleClick up to a handler in its parent function:
 ![image](https://user-images.githubusercontent.com/48658337/181155282-37b74539-be01-4141-8cb4-25fc64166eb6.png)
 
-This function takes the screenshot function as a parameter. It edits the canvas temporarily and then actually takes the screenshot, then resets the canvas to its original state.
+This function takes the screenshot function as a parameter. It edits the canvas temporarily and then actually takes the screenshot, then resets the canvas to its original state. Basically I'm trying to say this was a pain in the ass to figure out and should probably be refactored at some point.
 
+### The easy way to figure out function types 😎
+This error (screenshot below) came up while working on converting ScheduleNameDialog to ts. Didn't take long for me but I can see how this could block someone if they don't know what dev tools to use.
 
+![image](https://user-images.githubusercontent.com/48658337/181163912-6b5eb987-fcf5-4abf-a0ca-e5aaae4d2352.png)
+
+The first thing I try for these is a `ctrl-f` for the function name to see where it's being used for hints. I then hover over the prop it's being passed to to see if the prop type tells me what kind of function it's expecting. In this case, no such luck because the parameter is `any` type (see below). If it isn't clear, my mouse is hovered over the word `onClick` for that dialog to pop up in VSCode.
+
+![image](https://user-images.githubusercontent.com/48658337/181164055-d2b41133-b9a3-49bd-b983-3aa1c8b5b1e7.png)
+
+Next, I use this crazy hack to coerce IntelliSense into telling me what the function type is:
+
+![image](https://user-images.githubusercontent.com/48658337/181164647-b7b6e1fe-67db-4fda-a7b2-03e21ab37561.png)
+
+Putting the function inline for some reason makes it work, and it tells me the function type. Then I just copy/paste that to the definition in our class, and it fixes the error. In my case, I also removed one of the types from the union because I knew it would be a TextArea specifically.
+
+![image](https://user-images.githubusercontent.com/48658337/181164449-81d89f37-bd39-4ee4-bf01-b65c5132213d.png)
+
+Bam, compiler error fixed!
