@@ -3,7 +3,6 @@ https://github.com/icssc/AntAlmanac/pull/411
 ![spent too much time making this. Used Google Docs, inserted gif and recorded on ScreenToGif](https://user-images.githubusercontent.com/48658337/179673704-2e9f82ea-ef99-4fd7-96af-36ce5bd82306.gif)
 
 This is a dev log about rewriting our project in TypeScript. So far the only author is @EricPedley.
-
 ## Getting Started
 - First thing I did was follow the Create-React-App tutorial for installing TypeScript on our project: https://create-react-app.dev/docs/adding-typescript/
 
@@ -104,3 +103,9 @@ Putting the function inline for some reason makes it work, and it tells me the f
 ![image](https://user-images.githubusercontent.com/48658337/181164449-81d89f37-bd39-4ee4-bf01-b65c5132213d.png)
 
 Bam, compiler error fixed!
+
+
+
+
+***
+Congrats on reaching the bottom! If you were curious about the background images in the code screenshots, they're frames from the movie _5 Centimeters per Second_ displayed with the [VSCode background-cover extension](https://github.com/AShujiao/vscode-background-cover).
