@@ -1,6 +1,6 @@
 https://github.com/icssc/AntAlmanac/pull/411
 
-![spent too much time making this. Used Google Docs, inserted gif and recorded on ScreenToGif. If you don't know, this is the Jetstream Sam Thinking meme template. The original caption that made it viral was "I should dip my balls in sulfuric acid", and usually the captions follow along similarly self-destructive and absurd lines, so the implication is that the TypeScript rewrite will be painful, but by using a meme we're posing the complaint about the difficulty in a joking way instead of a whiny way. Thank you for coming to my TED talk.](https://user-images.githubusercontent.com/48658337/179673704-2e9f82ea-ef99-4fd7-96af-36ce5bd82306.gif)
+![I spent too much time making this. Arranged the gif and text with Docs and recorded it with ScreenToGif](https://user-images.githubusercontent.com/48658337/179673704-2e9f82ea-ef99-4fd7-96af-36ce5bd82306.gif "If you don't know, this is the Jetstream Sam Thinking meme template. The original caption that made it viral was 'I should dip my balls in sulfuric acid', and usually the captions follow along similarly self-destructive and absurd lines, so the implication is that the TypeScript rewrite will be painful, but by using a meme we're posing the complaint about the difficulty in a joking way instead of a whiny way. Thank you for coming to my TED talk.")
 
 This is a dev log about rewriting our project in TypeScript. So far the only author is @EricPedley.
 # Getting Started
