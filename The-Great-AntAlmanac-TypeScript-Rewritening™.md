@@ -51,3 +51,16 @@ After:
 ![image](https://user-images.githubusercontent.com/48658337/180634200-0d8fe534-3771-464f-b9c0-a7d78eb445d4.png)
 And all the references to state worked without any further code changes (except renaming `eventName` to `title` for consistency) 😎
 
+### Epic TypeScript Win 🙌
+![image](https://user-images.githubusercontent.com/48658337/181152178-6e1fec85-ed16-4649-b513-eee97a8e7c77.png)
+
+Can you tell what's wrong with this code? It's not immediately clear anything is wrong, until we add *TYPESCRIPT*
+
+![image](https://user-images.githubusercontent.com/48658337/181152612-be1224bd-2114-4a22-ad83-4f2f6f044171.png)
+
+The string for the action is being passed to the label prop instead of the action prop like it should be. With TS, it's an easy catch. I wonder who wrote this buggy code in the first place ... 😳
+
+![image](https://user-images.githubusercontent.com/48658337/181152897-d465358d-4d22-42e3-a34f-4f5ae105693e.png)
+
+
+
