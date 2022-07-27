@@ -62,15 +62,28 @@ The string for the action is being passed to the label prop instead of the actio
 
 ![image](https://user-images.githubusercontent.com/48658337/181152897-d465358d-4d22-42e3-a34f-4f5ae105693e.png)
 
-### Horrendous Prop Drilling 😱
-This one belongs on The Daily WTF
+### Prop Drilling with functions 😵
+> Picture this: a deeply nested child component needs access to some variable in an ancestor component. Let's say we have a structure like A -> B -> C -> D where A is the parent of B, and so on. The easy way, prop drilling, is for A to pass the variable as a prop to B, and B to C, and C to D. This can get confusing sometimes, so prop drilling is generally considered bad practice. If you google the term, most articles are about how to avoid it.
 
 So, our site has a button to screenshot your schedule from the calendar view.
 
-![image](https://user-images.githubusercontent.com/48658337/181154168-d9ee5a75-c982-4926-a1f1-b2792058dbf8.png)
-
-
-That component is nested like so:
+That component is nested like so (the box colors are referring to the annotated screenshot below):
 - ScheduleCalendar (red box)
   - CalendarPaneToolbar (yellow box)
     - ScreenshotButton (green box)
+![image](https://user-images.githubusercontent.com/48658337/181154168-d9ee5a75-c982-4926-a1f1-b2792058dbf8.png)
+
+Now, the ScreenshotButton is kinda normal, it just has an onClick prop for the Button element inside itself. But looking closely you see it's totally fucked.
+
+![image](https://user-images.githubusercontent.com/48658337/181154540-5dbc77c5-8112-474d-8e3e-60b49c2afcd8.png)
+
+handleClick is a function defined in ScreenshotButton that actually creates the png and downloads it. But, that's passed to a function that it receives via props from CalendarPaneToolbar:
+
+![image](https://user-images.githubusercontent.com/48658337/181154627-20ab07a1-52f4-4a5f-a760-8ab0d9b1cf4c.png)
+
+And onTakeScreenshot is both the name of ScreenshotButton's parameter we're passing this arrow function to, as well as the name of a prop being passed to CalendarPaneToolbar. Basically, all this arrow function does is call logAnalytics and then pass handleClick up to a handler in its parent function:
+![image](https://user-images.githubusercontent.com/48658337/181155282-37b74539-be01-4141-8cb4-25fc64166eb6.png)
+
+This function takes the screenshot function as a parameter. It edits the canvas temporarily and then actually takes the screenshot, then resets the canvas to its original state.
+
+
