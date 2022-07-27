@@ -20,7 +20,7 @@ This is a dev log about rewriting our project in TypeScript. So far the only aut
 ## Getting into the weeds
 > Getting involved with more complicated details.
 
-### Breaking down a TypeScript compiler error
+### Breaking down a TypeScript compiler error 🤓
 - Just had a tough time rewriting the ConditionalWrapper component in TS, hoping to use this example to illustrate how to read TS error messages. Read it and then read on.
 ![image](https://user-images.githubusercontent.com/48658337/179870749-8887f0d8-3f00-4841-90b2-7eb714845491.png)
 The error message looks intimidating but when you break it down is actually makes a lot of sense when we break it down.
@@ -38,7 +38,7 @@ So, the fix? Change the type of children to ReactElement to guarantee it has all
 
   ![image](https://user-images.githubusercontent.com/48658337/179871994-73d01bbb-902c-4706-baa3-b70545ddd4b1.png)
 
-### More tough compiler errors.
+### More tough compiler errors 🙃
 
 - This is harder than I thought it would be. I'm having trouble rewriting the News component because its state has two properties that are initialized to null, and later in functions it has checks for if those properties are non-falsy and their length is not zero, but the problem is that since they're intiialized to undefined, the compiler thinks that the second part that checks the length is unreachable, so it assigns the length property the 'never' type since it thinks that it won't be able to get it because that state value is undefined, even though it is updated in another function to be not undefined. Using null gives the same problem. Might have to resort to posting on StackOverflow for this one because I'm not finding existing answers, or rewrite the component as a functional component instead of a class component.
 
@@ -62,5 +62,15 @@ The string for the action is being passed to the label prop instead of the actio
 
 ![image](https://user-images.githubusercontent.com/48658337/181152897-d465358d-4d22-42e3-a34f-4f5ae105693e.png)
 
+### Horrendous Prop Drilling 😱
+This one belongs on The Daily WTF
+
+So, our site has a button to screenshot your schedule from the calendar view.
+
+![image](https://user-images.githubusercontent.com/48658337/181154168-d9ee5a75-c982-4926-a1f1-b2792058dbf8.png)
 
 
+That component is nested like so:
+- ScheduleCalendar (red box)
+  - CalendarPaneToolbar (yellow box)
+    - ScreenshotButton (green box)
