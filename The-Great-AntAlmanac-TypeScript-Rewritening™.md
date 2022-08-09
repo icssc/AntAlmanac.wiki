@@ -104,8 +104,10 @@ Putting the function inline for some reason makes it work, and it tells me the f
 
 Bam, compiler error fixed!
 
+## Duplicate Interface Names 😵
+While writing the CourseDetailView component in TS I tried to use my editor autocomplete to auto-import the CustomEvent type I had defined earlier and I realized I had defined it in two places, one where the start and end times were strings, and one where they were `Date` objects. Uh-oh! The problem is that custom events only ever show the date visually, so it's using string, while the course events actually use the properties of a date object.
 
-
+Ahh, it gets worse! To keep track of what day of the week the event is on, one CustomEvent uses a boolean array, while the other one just adds multiple instances for each day of the week the event is on.
 
 ***
 Congrats on reaching the bottom! If you were curious about the background images in the code screenshots, they're frames from the movie _5 Centimeters per Second_ displayed with the [VSCode background-cover extension](https://github.com/AShujiao/vscode-background-cover).
