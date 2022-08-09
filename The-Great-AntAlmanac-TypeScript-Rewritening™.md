@@ -109,5 +109,7 @@ While writing the CourseDetailView component in TS I tried to use my editor auto
 
 Ahh, it gets worse! To keep track of what day of the week the event is on, one CustomEvent uses a boolean array, while the other one just adds multiple instances for each day of the week the event is on.
 
+The biggest problem here is that one CustomEvent takes its start and end time from an `<input type=time ...>` element and the other one gets it from who-knows-where but I did some sophisticated investigation (console.log) and found out it is indeed using `Date` objects. I'm just going to do the lazy solution and rename one of the CustomEvents and add comments on both clarifying their properties.
+
 ***
 Congrats on reaching the bottom! If you were curious about the background images in the code screenshots, they're frames from the movie _5 Centimeters per Second_ displayed with the [VSCode background-cover extension](https://github.com/AShujiao/vscode-background-cover).
