@@ -61,6 +61,8 @@ The string for the action is being passed to the label prop instead of the actio
 
 ![image](https://user-images.githubusercontent.com/48658337/181152897-d465358d-4d22-42e3-a34f-4f5ae105693e.png)
 
+Edit: after scrolling through this again I spotted a mistake: when I was resetting the code back to JS for the first screenshot I even mistyped `label` as `line`, and that didn't give me any errors since the file was in JS. I probably would've caught it manually testing with the console open but catching it sooner is always better.
+
 ## Prop Drilling with functions 😵
 > Picture this: a deeply nested child component needs access to some variable in an ancestor component. Let's say we have a structure like A -> B -> C -> D where A is the parent of B, and so on. The easy way, prop drilling, is for A to pass the variable as a prop to B, and B to C, and C to D. This can get confusing sometimes, so prop drilling is generally considered bad practice. If you google the term, most articles are about how to avoid it.
 
