@@ -1,4 +1,5 @@
 We use a GitHub project to organize our issues: https://github.com/orgs/icssc/projects/8/views/1  
+"Kanban Board" refers to the column layout.
 
 The purpose of using the board is to clearly identify which issues the AntAlmanac team in ICSSC projects committee is going to work on and which we're leaving for open-source contributors, as well as to track our progress during sprints.
 
