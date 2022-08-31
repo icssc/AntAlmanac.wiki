@@ -114,10 +114,7 @@ Ahh, it gets worse! To keep track of what day of the week the event is on, one C
 The biggest problem here is that one CustomEvent takes its start and end time from an `<input type=time ...>` element and the other one gets it from who-knows-where but I did some sophisticated investigation (console.log) and found out it is indeed using `Date` objects. I'm just going to do the lazy solution and rename one of the CustomEvents and add comments on both clarifying their properties.
 
 ## Why Node server-side is awesome 
-The PeterPortal API is also written in TypeScript, so I can just steal their types for the API responses. I just straight-up copypasted their type files into AntAlmanac and it just works (with minor modifications since we do some processing on the API response).
-![image](https://user-images.githubusercontent.com/48658337/187598762-c9731b07-2a71-4e82-8c9a-65724dd67294.png)
-![image](https://user-images.githubusercontent.com/48658337/187598861-7d5b77dd-c1bd-42a6-8d56-18907b2a8aa1.png)
-![image](https://user-images.githubusercontent.com/48658337/187598790-55e7a966-6279-46ba-8ddc-0ceb825e6fd5.png)
+The PeterPortal API is also written in TypeScript, so I can just steal their types for the API responses. I straight-up copypasted their type files into AntAlmanac and it makes life so much easier. I was just converting a component that took `meetings` as a prop, so I took a guess that there was an interface named Meeting to use, and just wrote it, let VSCode auto-import it from the types file, and it just worked without any looking through files or console logging anything. The feeling when it just works without any extra work is extremely satisfying.
 
 
 
