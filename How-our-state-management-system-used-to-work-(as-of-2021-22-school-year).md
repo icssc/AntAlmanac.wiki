@@ -1,4 +1,4 @@
-> This post is inaccurate in some ways as of PR #410. We removed `flux` so the chain of events is a bit shorter now, and more easily traversed since there aren't any more events tied together with string ids.
+> This post is inaccurate in some ways as of PR [#410](https://github.com/icssc/AntAlmanac/pull/410). We removed `flux` so the chain of events is a bit shorter now, and more easily traversed since there aren't any more events tied together with string ids.
 
 I'm writing this post partly for myself to get a better high-level picture of how we're managing our application state to help with thinking about a different way. This post will also help team members navigate the project hopefully.
 
