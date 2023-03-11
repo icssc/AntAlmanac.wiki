@@ -17,7 +17,6 @@ I can think of three ways to use this checklist:
   - [ ] Add a weekend class (usually DRAMA classes) and verify it expands
   ## Calendar Event Menu (the popup when you click on an event)
   - [ ] Copy section code
-  - [ ] Click on location and it opens another tab, and the link works correctly
   - [ ] Change the color of the event
 # Right Pane
   ## Search
@@ -26,3 +25,7 @@ I can think of three ways to use this checklist:
   - [ ] 
   ## Added Classes
   ## Map
+  - [ ] See your location by clicking on the locate button (top left)
+  - [ ] Clicking on a location link (e.g., ICS 173) opens the Map tab and a marker popup appears on the (correct) building
+      - [ ] Clicking on "fake" location does nothing
+  - [ ] 
