@@ -26,6 +26,9 @@ I can think of three ways to use this checklist:
   ## Added Classes
   ## Map
   - [ ] See your location by clicking on the locate button (top left)
-  - [ ] Clicking on a location link (e.g., ICS 173) opens the Map tab and a marker popup appears on the (correct) building
+  - [ ] Clicking on a location link (e.g., ICS 173) from the section table or calendar opens the Map tab and a marker popup appears on the (correct) building
       - [ ] Clicking on "fake" location does nothing
-  - [ ] 
+  - [ ] Fuzzy search bar that mimics the behavior of location link (focus and popup).
+  - [ ] Filter locations by day
+  - [ ] Marker popup has information about class that occurs there.
+  - [ ] Link of location name in marker popup leads to [its page on UCI's website](https://classrooms.uci.edu/classrooms/)
