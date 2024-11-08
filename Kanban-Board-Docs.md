@@ -16,3 +16,4 @@ Here is an explanation for what each of the columns is for:
 
 
 ![screenshot](https://user-images.githubusercontent.com/48658337/179345900-c9afa058-0b9b-4b95-82f6-13356df48214.png)
+*Note: columns as they are now may not match this example screenshot. Please refer to the column descriptions.*
